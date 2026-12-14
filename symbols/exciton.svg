@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 143 117" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-285,-14)">
+        <g id="exciton" transform="matrix(1,0,0,1,-236.421029,13.997295)">
+            <rect x="521.421" y="0" width="142.232" height="116.634" style="fill:none;"/>
+            <g id="exciton1" affinity:id="exciton" transform="matrix(0.069308,-0.132985,0.132985,0.069308,343.860871,373.524223)">
+                <g transform="matrix(0.566254,1.994707,-2.030437,0.576397,3186.42817,-2893.355509)">
+                    <path d="M1603.633,621.575C1650.295,621.575 1688.178,658.792 1688.178,704.633C1688.178,750.473 1650.295,787.69 1603.633,787.69L1402.828,787.69C1356.166,787.69 1318.282,750.473 1318.282,704.633C1318.282,658.792 1356.166,621.575 1402.828,621.575L1603.633,621.575Z" style="fill:rgb(43,133,194);"/>
+                </g>
+                <g transform="matrix(1.47477,-0,0,1.47477,466.560403,-449.284034)">
+                    <ellipse cx="1410.668" cy="516.647" rx="92.069" ry="90.661" style="fill:rgb(224,242,255);"/>
+                </g>
+                <g transform="matrix(0.681598,1.307811,-1.307811,0.681598,2201.314275,-1912.65843)">
+                    <text x="1411.965px" y="521.945px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:125px;">e</text>
+                </g>
+                <g transform="matrix(1.47477,0,0,1.47477,588.241797,-53.602216)">
+                    <ellipse cx="1410.668" cy="516.647" rx="92.069" ry="90.661" style="fill:rgb(0,42,73);"/>
+                </g>
+                <g transform="matrix(0.681598,1.307811,-1.307811,0.681598,2311.718627,-1511.403815)">
+                    <text x="1411.965px" y="521.945px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:125px;fill:white;">h</text>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

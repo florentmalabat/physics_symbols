@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 162 51" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:square;stroke-miterlimit:1.5;">
+    <g transform="matrix(1,0,0,1,-550,-418)">
+        <g id="thin_layer" transform="matrix(0.939047,0,0,0.624015,-1072.371692,337.103683)">
+            <rect x="1728" y="130.16" width="171.509" height="80.323" style="fill:none;"/>
+            <g transform="matrix(0.30875,0,0,0.464621,1530.106312,-525.579737)">
+                <path d="M686.227,1505.7L869.425,1458.858L1003.318,1459.105L1158.901,1458.108L1011.466,1506.246L1011.466,1526.559L1158.901,1476.959L1158.901,1458.108" style="fill:none;stroke:black;stroke-width:2.87px;"/>
+            </g>
+            <g transform="matrix(1.064909,0,0,1.850823,-118.929531,-140.745013)">
+                <rect x="1747.34" y="170.162" width="94.257" height="5.131" style="fill:none;stroke:black;stroke-width:0.77px;stroke-linecap:round;"/>
+            </g>
+        </g>
+    </g>
+</svg>

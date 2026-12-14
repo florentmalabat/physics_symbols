@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 72 67" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-285,-182)">
+        <g id="electron_shadow" transform="matrix(0.5,0,0,0.526299,24.5,107.04749)">
+            <rect x="521" y="143.882" width="142.232" height="125.83" style="fill:none;"/>
+            <g transform="matrix(0.204427,-0.372643,0.392243,0.194212,99.044461,627.19445)">
+                <ellipse cx="1410.668" cy="516.647" rx="92.069" ry="90.661" style="fill:rgb(115,174,218);"/>
+            </g>
+            <g transform="matrix(0.204427,-0.372643,0.392243,0.194212,99.046881,627.191556)">
+                <path d="M1427.41,605.81C1421.98,606.794 1416.385,607.308 1410.668,607.308C1359.854,607.308 1318.599,566.684 1318.599,516.647C1318.599,466.609 1359.854,425.986 1410.668,425.986C1412.091,425.986 1413.507,426.017 1414.914,426.08C1372.081,433.842 1339.586,470.836 1339.586,515.244C1339.586,563.88 1378.563,603.622 1427.41,605.81Z" style="fill:rgb(59,130,181);"/>
+            </g>
+            <g transform="matrix(0.442318,-0,0,0.420215,-49.702695,-3.852202)">
+                <text x="1411.965px" y="521.945px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:125px;fill:white;">e</text>
+            </g>
+        </g>
+    </g>
+</svg>

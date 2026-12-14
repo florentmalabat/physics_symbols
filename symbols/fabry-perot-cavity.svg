@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 276 171" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-miterlimit:1.5;">
+    <g transform="matrix(1,0,0,1,-507,0)">
+        <g id="fabry-perot-cavity" transform="matrix(1,0,0,1,-273.139035,4.195325)">
+            <rect x="780.759" y="-4.195" width="274.788" height="170.216" style="fill:none;"/>
+            <g>
+                <g transform="matrix(0.042536,0,0,0.081644,867.695762,12.956924)">
+                    <path d="M927.503,1319.416L927.503,1402.386L224.455,1402.386L224.455,262.307L927.503,262.307L927.503,345.277C633.198,345.277 394.259,563.526 394.259,832.347C394.259,1101.168 633.198,1319.416 927.503,1319.416Z" style="fill:rgb(192,220,255);stroke:rgb(22,37,106);stroke-width:25.6px;"/>
+                </g>
+                <g transform="matrix(-0.042536,0,0,0.081644,1033.47884,12.956924)">
+                    <path d="M927.503,1319.416L927.503,1402.386L224.455,1402.386L224.455,262.307L927.503,262.307L927.503,345.277C633.198,345.277 394.259,563.526 394.259,832.347C394.259,1101.168 633.198,1319.416 927.503,1319.416Z" style="fill:rgb(192,220,255);stroke:rgb(22,37,106);stroke-width:25.6px;"/>
+                </g>
+            </g>
+            <g transform="matrix(0.080025,0,0,0.081644,809.10475,-9.047802)">
+                <g transform="matrix(12.496098,-0,-0,12.248325,-361.958421,59.434719)">
+                    <path d="M81.367,67.239L88.867,70.989L81.367,74.739L81.367,67.239Z" style="fill:rgb(197,40,54);"/>
+                    <path d="M32.235,70.989L82.867,70.989" style="fill:none;stroke:rgb(197,40,54);stroke-width:2.5px;stroke-linecap:butt;"/>
+                </g>
+            </g>
+            <g transform="matrix(-0.080025,0,0,0.081644,872.275088,19.190122)">
+                <g transform="matrix(-12.496098,0,0,12.248325,1151.341164,-286.432559)">
+                    <path d="M39.735,102.977L32.235,99.227L39.735,95.477L39.735,102.977Z" style="fill:rgb(197,40,54);"/>
+                    <path d="M88.867,99.227L38.235,99.227" style="fill:none;stroke:rgb(197,40,54);stroke-width:2.5px;stroke-linecap:butt;"/>
+                </g>
+            </g>
+            <g transform="matrix(0.109136,0,0,0.06962,762.743036,6.310561)">
+                <g transform="matrix(9.162914,-0,-0,14.363748,159.398049,-150.903905)">
+                    <use xlink:href="#_Image1" x="211.088" y="66.669" width="9px" height="7px"/>
+                    <clipPath id="_clip2">
+                        <path d="M215.917,70.631L217.529,68.721C219.703,70.555 221.083,73.299 221.083,76.362L221.083,93.854C221.083,99.371 216.604,103.85 211.088,103.85L129.809,103.85C124.292,103.85 119.813,99.371 119.813,93.854L119.813,76.362C119.813,70.846 124.292,66.367 129.809,66.367L211.088,66.367L211.088,68.867L129.809,68.867C125.672,68.867 122.313,72.225 122.313,76.362L122.313,93.854C122.313,97.991 125.672,101.35 129.809,101.35L211.088,101.35C215.225,101.35 218.583,97.991 218.583,93.854L218.583,76.362C218.583,74.065 217.547,72.007 215.917,70.631Z"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip2)">
+                        <use xlink:href="#_Image3" x="119.813" y="66.367" width="102px" height="38px"/>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <image id="_Image1" width="9px" height="7px" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAkAAAAHCAYAAADam2dgAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAqUlEQVQYlV2OsQsBcRzFP193JlKIFDmJrMpusCkpmSxKGYjh6lIWq93mv7jl/iLL/e526qf0s11+Xr167/V6PdEqNTpW6DjhrRK0SnjHKTpWlEZD2v4eNw0jHrc7/6gvZnTOvgDkWruNNLdrq+AUC3jBMfM5AC84SGO1zMLKZEy+WharBNC9nKjNpwAUBn1r2c2UiPSuF/N5vhDXsQ8aYyx+tDZJGJnf7As38ES8Ds7lOAAAAABJRU5ErkJggg=="/>
+        <image id="_Image3" width="102px" height="38px" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGYAAAAmCAYAAAA2h+4OAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAeklEQVRoge3RMRHAIADAwFI1KMD/gi5qoDsZ/hXkLmPPdR5y3tsB/DMmypgoY6KMiTImypgoY6KMiTImypgoY6KMiTImypgoY6KMiTImypgoY6KMiTImypgoY6KMiTImypgoY6KMiTImypgoY6KMiTImypgoY6KMifoAvkkCblHNiVYAAAAASUVORK5CYII="/>
+    </defs>
+</svg>

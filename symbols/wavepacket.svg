@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 183 89" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g transform="matrix(1,0,0,1,0,-295)">
+        <g id="wavepacket" transform="matrix(1,0,0,1,-236.206329,4.002913)">
+            <rect x="236.206" y="291.192" width="182.676" height="88.393" style="fill:none;"/>
+            <g transform="matrix(0.208512,0,0,0.208512,183.052822,192.620096)">
+                <g id="wavepacket1" affinity:id="wavepacket">
+                    <path d="M357.228,734.057C357.228,734.057 385.528,766.191 418.596,770.381C487.541,779.116 491.409,575.154 535.44,664.453C578.263,751.301 570.691,850.969 611.239,852.364C653.855,853.829 659.123,516.72 697.687,517.036C740.47,517.386 741.719,853.829 784.336,852.364C824.884,850.969 817.312,751.301 860.134,664.453C904.166,575.154 908.034,779.116 976.979,770.381C1010.047,766.191 1038.347,734.057 1038.347,734.057" style="fill:none;stroke:rgb(255,75,75);stroke-width:9.99px;"/>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
