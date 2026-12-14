@@ -1,3 +1,2 @@
 I drew some symbols in Affinity for my own physics research and saved them as SVG files. You can use/modify them to illustrate your physics topics (thesis, article, presentation...).
-
-<img width="1347" height="380" alt="image" src="https://github.com/user-attachments/assets/182c7561-3c93-4265-a38f-b167160ce4e7" />
+<img width="1123" height="841" alt="image" src="https://github.com/user-attachments/assets/ad3cfb11-600a-465d-a1a4-c233bb5a191f" />
